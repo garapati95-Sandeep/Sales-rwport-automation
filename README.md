@@ -1,2 +1,2 @@
-# Sales-rwport-automation
+# Sales-report-automation
 Sales reporting and Excel automation project
